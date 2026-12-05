@@ -1,0 +1,7 @@
+RESULTADOS DE REGRESIÓN LINEAL
+Datos de peso simulados
+MSE: 0.7409
+RMSE: 0.8608
+R2: 1.0000
+Pendiente: 5.0121
+Intercepto: -0.4138

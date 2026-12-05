@@ -1,0 +1,5 @@
+.venv/
+.venv_tfjs/
+__pycache__/
+*.pyc
+.vscode/

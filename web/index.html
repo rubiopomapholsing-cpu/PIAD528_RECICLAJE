@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasificador Inteligente de Residuos</title>
+    <link rel="stylesheet" href="./style.css?v=2">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.15.0/dist/tf.min.js"></script>
+</head>
+<body>
+    <main class="container">
+        <h1>♻️ Clasificador Inteligente de Residuos</h1>
+        <p>Selecciona una imagen para identificar si es papel, plástico o metal.</p>
+
+        <div class="panel">
+            <input type="file" id="imageInput" accept="image/*">
+            <img id="preview" alt="Vista previa">
+            <button id="predictButton" disabled>Clasificar residuo</button>
+            <p id="status">Cargando modelo...</p>
+            <h2 id="result"></h2>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
